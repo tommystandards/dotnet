@@ -4,6 +4,7 @@ description: Use when creating or renaming a .NET project, laying out a .NET rep
 metadata:
   covers-files: ["**/*.sln", "**/*.slnx"]
   covers-new-files: ["**/*.csproj"]
+  covers-commands: ["dotnet new", "dotnet sln"]
   loads-on: {create: src/Orders/Orders.csproj}
   not-on: {write: src/Orders/Orders.csproj}
 ---

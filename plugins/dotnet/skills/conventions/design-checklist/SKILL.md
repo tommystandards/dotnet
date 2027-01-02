@@ -2,9 +2,9 @@
 name: design-checklist
 description: Use when writing or reviewing the design of a .NET change, to check that it decides architecture, layers, domain types, boundaries, errors, dependencies and tests before any code.
 metadata:
-  covers-new-files: ["designs/**/*.md"]
-  loads-on: {create: designs/export.md}
-  not-on: {create: docs/export/README.md}
+  covers-files: ["designs/**/*.md"]
+  loads-on: {write: designs/export.md}
+  not-on: {write: docs/export/README.md}
 ---
 
 # .NET design checklist
