@@ -1,6 +1,10 @@
 ---
 name: project-layout-single-service
 description: "Use when laying out, changing or reviewing a single-service .NET repository: its projects, optional hosts, test projects and project reference direction."
+metadata:
+  covers-files: ["**/*.csproj", "**/*.sln", "**/*.slnx"]
+  loads-on: {write: src/Web/Web.csproj}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Single-service structure

@@ -1,6 +1,10 @@
 ---
 name: keyed-unions
 description: Use when writing, reviewing or deciding C# behaviour that varies by a closed key where the variants take different parameters or return types, resolved as a union through keyed dependency injection.
+metadata:
+  covers-text: {"**/*.cs": ["switch", "Keyed", "[Union"]}
+  loads-on: {write: src/Orders/Order.cs, text: return format switch}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Keyed unions

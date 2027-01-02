@@ -1,6 +1,11 @@
 ---
 name: specification
 description: Use when writing an EF Core specification, composing predicates, deciding what a specification may capture and how it is evaluated, or reviewing any of these.
+metadata:
+  covers-files: ["**/*Specification.cs"]
+  covers-text: {"**/*.cs": ["Specification"]}
+  loads-on: {write: src/Orders/OpenOrdersSpecification.cs}
+  not-on: {write: src/Orders/OrderRepository.cs}
 ---
 
 # EF Core specifications

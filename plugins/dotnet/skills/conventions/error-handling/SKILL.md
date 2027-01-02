@@ -2,7 +2,9 @@
 name: error-handling
 description: "Use when writing, reviewing or deciding how C# fails: throwing or catching an exception, returning an expected failure the caller branches on, or writing an error message."
 metadata:
-  always-on: true
+  covers-files: ["**/*.cs", "**/*.razor", "**/*.cshtml"]
+  loads-on: {write: src/Orders/Order.cs}
+  not-on: {write: src/export.py}
 ---
 
 # .NET error handling

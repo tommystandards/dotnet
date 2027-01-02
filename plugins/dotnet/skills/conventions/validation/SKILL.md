@@ -1,6 +1,11 @@
 ---
 name: validation
 description: Use when validating input shape with FluentValidation, checking domain eligibility, combining validation into a Reunion Result, or reviewing any of these.
+metadata:
+  covers-files: ["**/*Validator.cs"]
+  covers-text: {"**/*.cs": ["AbstractValidator", "IValidator", "FluentValidation", "RuleFor", "ValidationResult", "ValidationErrors"]}
+  loads-on: {write: src/Orders/PlaceOrderRequestValidator.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Validation

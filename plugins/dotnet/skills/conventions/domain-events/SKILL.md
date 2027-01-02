@@ -1,6 +1,10 @@
 ---
 name: domain-events
 description: Use when raising a domain event from a C# entity, writing a domain event handler, translating a domain event into a published integration event, or reviewing any of these.
+metadata:
+  covers-text: {"**/*.cs": ["DomainEvent", "IntegrationEvent", "Raise("]}
+  loads-on: {write: src/Orders/Order.cs, text: "Raise(new OrderPlacedDomainEvent(Id));"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Domain events

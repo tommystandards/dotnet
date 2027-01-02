@@ -1,6 +1,10 @@
 ---
 name: concurrency
 description: "Use when writing or reviewing an EF Core write that can race: a concurrency token, handling DbUpdateConcurrencyException, a pessimistic row lock or an advisory lock."
+metadata:
+  covers-text: {"**/*.cs": ["DbUpdateConcurrencyException", "IsConcurrencyToken", "IsRowVersion", "[Timestamp]", "[ConcurrencyCheck]", "xmin", "FOR UPDATE", "FOR NO KEY UPDATE", "FOR KEY SHARE", "FOR SHARE", "UPDLOCK", "RowLock", "advisory"]}
+  loads-on: {write: src/Orders/OrderRepository.cs, text: "catch (DbUpdateConcurrencyException)"}
+  not-on: {write: src/Orders/OrderRepository.cs}
 ---
 
 # EF Core concurrency

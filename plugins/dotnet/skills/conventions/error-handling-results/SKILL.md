@@ -1,6 +1,11 @@
 ---
 name: error-handling-results
 description: Use when declaring, changing or reviewing an operation's typed error union, its error codes or messages, in a project that selects Reunion and Dunet.
+metadata:
+  covers-files: ["**/*Error.cs", "**/*Errors.cs"]
+  covers-text: {"**/*.cs": ["[Union", "IError", "ErrorDefinition", "ErrorCode", "using Dunet"]}
+  loads-on: {write: src/Orders/PlaceOrderError.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Typed application errors

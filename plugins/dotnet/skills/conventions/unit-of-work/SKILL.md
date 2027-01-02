@@ -1,6 +1,11 @@
 ---
 name: unit-of-work
 description: Use when writing a C# use case, repository or outbox publisher that stages or saves changes, deciding who commits and what envelope a commit runs in, or reviewing any of these.
+metadata:
+  covers-files: ["**/*Repository.cs"]
+  covers-text: {"**/*.cs": ["SaveChanges", "UnitOfWork", "BeginTransaction", "TransactionScope", "ExecutionStrategy"]}
+  loads-on: {write: src/Orders/PlaceOrder.cs, text: "await db.SaveChangesAsync(ct);"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Unit of work

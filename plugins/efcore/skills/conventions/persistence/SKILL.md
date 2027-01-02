@@ -1,6 +1,12 @@
 ---
 name: persistence
 description: "Use when writing, changing or reviewing EF Core data access: a DbContext, repositories and IQueryable, cancellation, schema and table names, commits and transactions, migrations or foreign keys to read models."
+metadata:
+  covers-files: ["**/Migrations/**/*.cs", "**/*DbContext.cs", "**/*Repository.cs"]
+  covers-text: {"**/*.cs": ["DbContext", "DbSet<", "IQueryable", "EntityFrameworkCore", "ModelBuilder", "EntityTypeBuilder", "MigrationBuilder", "FromSql"]}
+  covers-commands: ["dotnet ef"]
+  loads-on: {run: dotnet ef migrations add Orders}
+  not-on: {run: dotnet build}
 ---
 
 # EF Core persistence

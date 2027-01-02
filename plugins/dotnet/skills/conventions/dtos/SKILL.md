@@ -1,6 +1,11 @@
 ---
 name: dtos
 description: Use when naming, writing or reviewing a C# type that carries data between callers, such as a summary, a DTO or a page of results.
+metadata:
+  covers-files: ["**/*Dto.cs", "**/*Dtos.cs", "**/*Summary.cs"]
+  covers-text: {"**/*.cs": ["Dto", "Summary", "Pagination<"]}
+  loads-on: {write: src/Orders/OrderDto.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # DTO naming

@@ -1,6 +1,11 @@
 ---
 name: repositories
 description: Use when writing, naming or reviewing a repository or store, its query and write methods or what it returns, or deciding where its boundary with the application lies, such as where resolution rules over persisted data belong.
+metadata:
+  covers-files: ["**/*Repository.cs", "**/*Store.cs", "**/*Projection.cs"]
+  covers-text: {"**/*.cs": ["Repository"]}
+  loads-on: {write: src/Orders/OrderRepository.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Repository naming and contracts

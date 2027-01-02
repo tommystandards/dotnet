@@ -1,6 +1,11 @@
 ---
 name: seeding-scope
 description: Use when writing or reviewing a development or test seeder, a seeding simulator or a fixture that needs seeded data, to decide what may be written directly.
+metadata:
+  covers-files: ["**/*Seed*.cs", "**/*Seed*/**/*.cs"]
+  covers-text: {"**/*.cs": ["Seeder", "Seed("]}
+  loads-on: {write: tests/Orders/OrderSeeder.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Seeding scope

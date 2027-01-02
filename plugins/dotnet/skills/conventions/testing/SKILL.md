@@ -1,6 +1,11 @@
 ---
 name: testing
 description: Use when writing, naming or reviewing any .NET test, or choosing an assertion library, at the unit, integration or end-to-end tier.
+metadata:
+  covers-files: ["**/*Tests.cs", "**/*Test.cs", "**/tests/**/*.cs", "**/*Tests/**/*.cs", "**/*.feature"]
+  covers-text: {"**/*.cs": ["[Fact]", "[Fact(", "[Theory]", "[Theory(", "[InlineData"]}
+  loads-on: {write: tests/Orders/OrderTests.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # .NET testing

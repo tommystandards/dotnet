@@ -1,6 +1,10 @@
 ---
 name: error-handling-carriers
 description: Use when choosing a .NET method's return type (Result, UnitResult, Option, nullable, collection or bool), constructing, observing or composing Reunion carriers, or reviewing any of these.
+metadata:
+  covers-text: {"**/*.cs": [" Result<", "<Result<", "UnitResult", " Option<", "<Option<", "using Reunion"]}
+  loads-on: {write: src/Orders/Order.cs, text: "public Result<Order, PlaceOrderError> Place()"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Result and Option carriers

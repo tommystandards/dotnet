@@ -1,6 +1,12 @@
 ---
 name: project-layout-modules
 description: "Use when laying out, changing or reviewing a modular .NET service or a layered shared library: layers, visibility, project names, module facades and cross-module rules."
+metadata:
+  covers-files: ["**/*.csproj", "**/*.sln", "**/*.slnx"]
+  covers-new-files: ["**/*.Contracts/**/*.cs", "**/*.Domain/**/*.cs", "**/*.Application/**/*.cs", "**/*.Infrastructure/**/*.cs", "**/*.Api/**/*.cs"]
+  covers-text: {"**/*.cs": ["InternalsVisibleTo"]}
+  loads-on: {create: src/Orders.Application/PlaceOrder.cs}
+  not-on: {write: src/Orders.Application/PlaceOrder.cs}
 ---
 
 # Module structure

@@ -1,6 +1,10 @@
 ---
 name: code-style
 description: "Use when writing, editing or reviewing any C# code: null checks, members set later, braces, optional parameters, repeated literals, or whether a rule belongs in .editorconfig."
+metadata:
+  covers-files: ["**/*.cs", "**/.editorconfig"]
+  loads-on: {write: src/Orders/Order.cs}
+  not-on: {write: src/export.py}
 ---
 
 # C# code style

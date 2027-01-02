@@ -1,6 +1,11 @@
 ---
 name: query-building
 description: Use when composing an EF Core query in an injected query builder, deciding a builder's lifetime and what it may hold, or reviewing any of these.
+metadata:
+  covers-files: ["**/*QueryBuilder.cs"]
+  covers-text: {"**/*.cs": ["QueryBuilder"]}
+  loads-on: {write: src/Orders/OrderQueryBuilder.cs}
+  not-on: {write: src/Orders/OrderRepository.cs}
 ---
 
 # EF Core query building

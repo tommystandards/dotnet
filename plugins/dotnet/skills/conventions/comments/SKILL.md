@@ -1,6 +1,10 @@
 ---
 name: comments
 description: Use when adding, editing or reviewing a comment or XML documentation on a C# type or member, or deciding whether a member needs one.
+metadata:
+  covers-text: {"**/*.cs": ["// ", "///", "/*"]}
+  loads-on: {write: src/Orders/Order.cs, text: "/// <summary>An order.</summary>"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Comments and XML documentation

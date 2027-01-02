@@ -1,6 +1,10 @@
 ---
 name: event-dispatch
 description: "Use when dispatching domain events from EF Core or reviewing that code: an interceptor, the save boundary, a transaction or outbox enlistment."
+metadata:
+  covers-text: {"**/*.cs": ["SaveChangesInterceptor", "TransactionInterceptor", "SavingChanges", "SavedChanges", "AddInterceptors"]}
+  loads-on: {write: src/Orders/Dispatcher.cs, text: "public sealed class Dispatcher : SaveChangesInterceptor"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # EF Core event dispatch

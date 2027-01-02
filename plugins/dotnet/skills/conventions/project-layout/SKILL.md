@@ -1,6 +1,12 @@
 ---
 name: project-layout
 description: Use when creating or renaming a .NET project, laying out a .NET repository or service, deciding which layout convention applies, or reviewing any of these.
+metadata:
+  covers-files: ["**/*.sln", "**/*.slnx"]
+  covers-new-files: ["**/*.csproj"]
+  covers-commands: ["dotnet new", "dotnet sln"]
+  loads-on: {create: src/Orders/Orders.csproj}
+  not-on: {write: src/Orders/Orders.csproj}
 ---
 
 # .NET project layout

@@ -1,6 +1,10 @@
 ---
 name: domain-values
 description: "Use when writing or reviewing a small immutable C# value or multi-value result: choosing struct or record, writing its static factory or a Try method."
+metadata:
+  covers-text: {"**/*.cs": ["record struct", "readonly struct", "public struct ", "internal struct ", "sealed record", "public record ", "internal record ", "bool Try"]}
+  loads-on: {write: src/Orders/Order.cs, text: "public readonly record struct Money(decimal Amount);"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Value semantics and construction
