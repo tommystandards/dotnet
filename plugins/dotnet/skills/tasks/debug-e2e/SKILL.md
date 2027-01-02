@@ -1,6 +1,11 @@
 ---
 name: debug-e2e
 description: Use when sweeping both end-to-end tiers in order, in a repository with a service and a browser end-to-end tier over one stack.
+metadata:
+  covers-moments: [failed-check]
+  covers-phrases: ["e2e", "end-to-end", "end to end"]
+  loads-on: {say: Sweep the end-to-end tests}
+  not-on: {say: Run the unit tests}
 ---
 
 # Sweep the service and browser end-to-end tiers

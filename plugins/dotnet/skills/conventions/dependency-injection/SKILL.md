@@ -1,6 +1,10 @@
 ---
 name: dependency-injection
 description: Use when writing a C# constructor that takes collaborators, registering services with Microsoft.Extensions.DependencyInjection, choosing a service lifetime, or reviewing any of these.
+metadata:
+  covers-text: {"**/*.cs": ["IServiceCollection", "IServiceProvider", "AddScoped", "AddSingleton", "AddTransient", "AddKeyed", "TryAdd", "private readonly I"]}
+  loads-on: {write: src/Web/Services.cs, text: "services.AddScoped<IOrders, Orders>();"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Dependency injection

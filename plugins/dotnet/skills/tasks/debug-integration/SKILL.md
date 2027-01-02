@@ -1,6 +1,11 @@
 ---
 name: debug-integration
 description: Use when reproducing a failing ASP.NET Core integration test and finding its cause.
+metadata:
+  covers-moments: [failed-check]
+  covers-phrases: ["integration test", "integration tests"]
+  loads-on: {say: Fix the failing integration test}
+  not-on: {say: Fix the failing unit test}
 ---
 
 # Debug an integration suite

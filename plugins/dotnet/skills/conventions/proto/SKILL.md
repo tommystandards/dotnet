@@ -1,6 +1,11 @@
 ---
 name: proto
 description: "Use when writing, changing or reviewing a .proto file or a gRPC service or client: message names, mappers, what crosses the wire, call credentials, or mapping an RpcException to an error."
+metadata:
+  covers-files: ["**/*.proto"]
+  covers-text: {"**/*.cs": ["RpcException", "Grpc.", "CallCredentials", "ServerCallContext", "AddGrpcClient"]}
+  loads-on: {write: protos/orders.proto}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # gRPC and Protobuf

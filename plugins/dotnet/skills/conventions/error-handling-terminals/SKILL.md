@@ -1,6 +1,10 @@
 ---
 name: error-handling-terminals
 description: Use when turning a Reunion Result or Option into an HTTP, worker or RPC response in a controller, endpoint or handler, or reviewing that code.
+metadata:
+  covers-text: {"**/*.cs": ["Reunion.AspNetCore", "ToOkOr", "ToNoContentOr", "ToCreatedOr", "ToCreatedAtActionOr", "ToActionResult", "ToResults", "ProblemDetails", "TypedResults"]}
+  loads-on: {write: src/Web/OrdersController.cs, text: "return result.ToOkOrProblem();"}
+  not-on: {write: src/Web/OrdersController.cs}
 ---
 
 # Result terminals

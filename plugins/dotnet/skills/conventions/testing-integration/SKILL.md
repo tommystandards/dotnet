@@ -1,6 +1,11 @@
 ---
 name: testing-integration
 description: Use when writing, changing or reviewing an ASP.NET Core integration test, its fixture, shared test setup, scoped-service access or test-class layout.
+metadata:
+  covers-files: ["**/*IntegrationTests*/**/*.cs", "**/*ApiTests.cs", "**/*Fixture.cs"]
+  covers-text: {"**/*.cs": ["WebApplicationFactory", "Respawner", "IClassFixture", "ICollectionFixture", "Testcontainers"]}
+  loads-on: {write: tests/Orders.IntegrationTests/OrderApiTests.cs}
+  not-on: {write: tests/Orders/OrderTests.cs}
 ---
 
 # Integration tests

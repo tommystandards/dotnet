@@ -1,6 +1,11 @@
 ---
 name: debug-e2e-api
 description: Use when reproducing and repairing a failing service-level end-to-end scenario against the full deployed stack.
+metadata:
+  covers-moments: [failed-check]
+  covers-phrases: ["e2e", "end-to-end", "end to end"]
+  loads-on: {run: gh run view 5 --log-failed}
+  not-on: {run: git status}
 ---
 
 # Debug a service end-to-end suite

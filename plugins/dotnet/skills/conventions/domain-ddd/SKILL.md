@@ -1,6 +1,11 @@
 ---
 name: domain-ddd
 description: "Use when modelling a domain in a C# project that uses domain-driven design: deciding entity or value object, an aggregate boundary or where a domain rule goes, or writing, changing or reviewing those types."
+metadata:
+  covers-files: ["**/*Domain*/**/*.cs"]
+  covers-text: {"**/*.cs": ["Entity", "AggregateRoot", "ValueObject", "DomainService"]}
+  loads-on: {write: src/Orders.Domain/Order.cs}
+  not-on: {write: src/Web/Program.cs}
 ---
 
 # Domain-driven design building blocks

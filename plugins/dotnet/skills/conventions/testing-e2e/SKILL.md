@@ -1,6 +1,11 @@
 ---
 name: testing-e2e
 description: Use when writing, changing or reviewing a browser end-to-end scenario with Reqnroll and Playwright, its setup steps or readiness gate.
+metadata:
+  covers-files: ["**/*.feature", "**/*E2E*/**/*.cs", "**/*EndToEnd*/**/*.cs"]
+  covers-text: {"**/*.cs": ["IPage", "[Given(", "[When(", "[Then(", "Microsoft.Playwright", "Reqnroll"]}
+  loads-on: {write: tests/Orders.E2E/PlaceOrder.feature}
+  not-on: {write: tests/Orders/OrderTests.cs}
 ---
 
 # End-to-end scenarios

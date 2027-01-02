@@ -1,6 +1,11 @@
 ---
 name: debug
 description: Use when checking a running Aspire application, inspecting resource health or logs, or investigating local startup and synchronization problems.
+metadata:
+  covers-commands: ["aspire", "aspire.cmd"]
+  covers-tools: ["aspire/*"]
+  loads-on: {run: aspire ps}
+  not-on: {run: dotnet build}
 ---
 
 # Debug an Aspire application

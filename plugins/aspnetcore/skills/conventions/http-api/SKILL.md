@@ -1,6 +1,11 @@
 ---
 name: http-api
 description: "Use when writing, changing or reviewing an ASP.NET Core HTTP API, its endpoints, controllers or the application services behind them: DTO or Response types, Request records, action and route names, idempotency keys or rate limiting."
+metadata:
+  covers-files: ["**/*Controller.cs", "**/*Endpoint.cs", "**/*Endpoints.cs", "**/*Request.cs", "**/*Requests.cs", "**/*Response.cs", "**/*Responses.cs"]
+  covers-text: {"**/*.cs": ["[HttpGet", "[HttpPost", "[HttpPut", "[HttpPatch", "[HttpDelete", "[Route(", "[ApiController]", "ControllerBase", "MapGet(", "MapPost(", "MapPut(", "MapPatch(", "MapDelete(", "MapGroup(", "Idempotency", "RateLimit"]}
+  loads-on: {write: src/Web/OrdersController.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # HTTP API contracts

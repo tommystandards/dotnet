@@ -1,6 +1,11 @@
 ---
 name: logging
 description: Use when adding, changing or reviewing logging or a temporary debugging probe in a .NET project that uses Microsoft.Extensions.Logging.
+metadata:
+  covers-files: ["**/Log.cs"]
+  covers-text: {"**/*.cs": ["ILogger", "[LoggerMessage", "logger.", "Logger.", "Console.Write", "Debug.Write"]}
+  loads-on: {write: src/Orders/Order.cs, text: "logger.LogInformation(\"Placed\");"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Logging

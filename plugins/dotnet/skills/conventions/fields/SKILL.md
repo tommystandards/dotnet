@@ -1,6 +1,10 @@
 ---
 name: fields
 description: Use when declaring a C# field, writing a constructor, choosing between a primary constructor and explicit fields, calling an inherited member, or reviewing any of these.
+metadata:
+  covers-text: {"**/*.cs": ["class ", "private readonly", "private static", "private const", "protected readonly", "base.", "base(", "this."]}
+  loads-on: {write: src/Orders/Order.cs, text: "private readonly IClock clock;"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Fields and member qualification

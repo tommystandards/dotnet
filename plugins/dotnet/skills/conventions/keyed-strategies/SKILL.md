@@ -1,6 +1,10 @@
 ---
 name: keyed-strategies
 description: Use when writing, reviewing or deciding C# behaviour that varies by a closed key such as an enum, with every variant behind one interface resolved through keyed dependency injection.
+metadata:
+  covers-text: {"**/*.cs": ["switch", "Keyed", "Strategy", "RequireAll<", "RequireExactly<"]}
+  loads-on: {write: src/Orders/Order.cs, text: return format switch}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Keyed strategies

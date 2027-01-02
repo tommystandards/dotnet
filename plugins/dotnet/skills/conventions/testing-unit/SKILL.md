@@ -1,6 +1,11 @@
 ---
 name: testing-unit
 description: Use when writing, changing or reviewing an xUnit unit test class, its constructor-built system under test or an architecture-guard allowlist, or deciding whether a .NET test belongs at the unit tier.
+metadata:
+  covers-files: ["**/*UnitTests*/**/*.cs"]
+  covers-text: {"**/*.cs": ["[Fact]", "[Fact(", "[Theory]", "[Theory(", "[InlineData", "TheoryData"]}
+  loads-on: {write: tests/Orders/OrderTests.cs, text: "[Fact]"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Unit tests

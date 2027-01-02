@@ -1,6 +1,11 @@
 ---
 name: debug-e2e-ui
 description: Use when reproducing a failing browser end-to-end scenario through the full-stack harness and finding its cause.
+metadata:
+  covers-moments: [failed-check]
+  covers-phrases: ["e2e", "end-to-end", "end to end"]
+  loads-on: {say: "Why does the e2e checkout scenario fail?"}
+  not-on: {say: "Why does the checkout fail?"}
 ---
 
 # Debug a browser end-to-end suite

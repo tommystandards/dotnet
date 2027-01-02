@@ -1,6 +1,10 @@
 ---
 name: parallelism
 description: Use when writing or reviewing C# that runs per-item work concurrently, such as Parallel.ForEachAsync, Task.WhenAll over a collection, or a batch of downstream calls.
+metadata:
+  covers-text: {"**/*.cs": ["Parallel.", "Task.WhenAll", "Task.Run", "SemaphoreSlim", "MaxDegreeOfParallelism"]}
+  loads-on: {write: src/Orders/Order.cs, text: "await Task.WhenAll(sends);"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Bounded parallelism

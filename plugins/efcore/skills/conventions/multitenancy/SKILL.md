@@ -1,6 +1,10 @@
 ---
 name: multitenancy
 description: "Use when adding, changing or reviewing EF Core tenant visibility: global query filters, a tenant-bound or tenant-independent read context, or IgnoreQueryFilters."
+metadata:
+  covers-text: {"**/*.cs": ["HasQueryFilter", "IgnoreQueryFilters", "Tenant"]}
+  loads-on: {write: src/Orders/OrderConfiguration.cs, text: "builder.HasQueryFilter(o => o.TenantId == tenant.Id);"}
+  not-on: {write: src/Orders/OrderConfiguration.cs}
 ---
 
 # EF Core multitenancy

@@ -1,6 +1,11 @@
 ---
 name: mapping
 description: Use when converting between C# types, writing a mapper or an extension method, converting an enum or lookup table, or reviewing any of these.
+metadata:
+  covers-files: ["**/*Mapper.cs", "**/*Mappers.cs", "**/*Extensions.cs"]
+  covers-text: {"**/*.cs": ["extension(", "(this ", "Mapper", "FrozenDictionary", "Enum.Parse"]}
+  loads-on: {write: src/Orders/OrderMappers.cs}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Mapping and extensions

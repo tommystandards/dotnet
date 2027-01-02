@@ -1,6 +1,11 @@
 ---
 name: microservice-boundaries
 description: Use when deciding what a .NET service or its shared code may depend on, how two services communicate or an endpoint's or client's protocol, adding or changing a distributed service's calls, endpoints, webhooks or HTTP clients, or reviewing these.
+metadata:
+  covers-files: ["**/*.proto"]
+  covers-text: {"**/*.cs": ["HttpClient", "HttpMessageHandler", "DelegatingHandler", "AddGrpcClient", "AddRefitClient", "[Get(", "[Post(", "AddServiceDiscovery", "AddServiceDefaults", "AddStandardResilienceHandler", "Webhook"]}
+  loads-on: {write: src/Web/Services.cs, text: "services.AddRefitClient<IPaymentsApi>();"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Service boundaries and communication

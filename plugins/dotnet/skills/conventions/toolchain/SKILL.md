@@ -1,6 +1,11 @@
 ---
 name: toolchain
 description: Use when configuring the .NET build's analyzers or their severities, banning an API, deciding whether a rule belongs in an analyzer or in prose, or reviewing any of these.
+metadata:
+  covers-files: ["**/.editorconfig", "**/.globalconfig", "**/Directory.Build.props", "**/Directory.Build.targets", "**/BannedSymbols.txt"]
+  covers-text: {"**/*.csproj": ["Analyzer", "NoWarn", "WarningsAsErrors"], "**/*.cs": ["#pragma warning", "SuppressMessage"]}
+  loads-on: {write: .editorconfig}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # .NET toolchain

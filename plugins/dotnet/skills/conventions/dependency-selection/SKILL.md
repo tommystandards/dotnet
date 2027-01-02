@@ -1,6 +1,11 @@
 ---
 name: dependency-selection
 description: Use when adding or replacing a NuGet package or other .NET dependency, choosing between a package and a platform facility, or reviewing any of these.
+metadata:
+  covers-files: ["**/*.csproj", "**/Directory.Packages.props"]
+  covers-commands: ["dotnet add", "dotnet package add"]
+  loads-on: {run: dotnet add package Polly}
+  not-on: {run: dotnet build}
 ---
 
 # .NET dependency selection

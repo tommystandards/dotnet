@@ -1,6 +1,10 @@
 ---
 name: authorization
 description: "Use when deciding, writing or reviewing access control in an ASP.NET Core service: permissions, roles, policies, handlers, object-level checks, revocation, or telling clients what a user may do."
+metadata:
+  covers-text: {"**/*.cs": ["[Authorize", "[AllowAnonymous", "IAuthorization", "AuthorizationHandler", "AuthorizationPolicy", "RequireAuthorization", "AddAuthorization", "IsInRole", "ClaimsPrincipal"]}
+  loads-on: {write: src/Web/OrdersController.cs, text: "[Authorize(Policy = \"orders.read\")]"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Authorization

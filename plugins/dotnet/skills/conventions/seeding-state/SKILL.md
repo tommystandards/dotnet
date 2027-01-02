@@ -1,6 +1,11 @@
 ---
 name: seeding-state
 description: Use when building seed state, writing a factory Seed method, sharing seed data between a producer, a consumer and tests, making a seeder safe to rerun, or reviewing any of these.
+metadata:
+  covers-files: ["**/*Seed*.cs", "**/*Seed*/**/*.cs"]
+  covers-text: {"**/*.cs": ["Seeder", "Seed("]}
+  loads-on: {write: tests/Orders/OrderFactory.cs, text: "public static Order Seed()"}
+  not-on: {write: src/Orders/Order.cs}
 ---
 
 # Seeding state
